@@ -11,7 +11,9 @@ class Settings(BaseSettings):
 
     # Application
     APP_NAME: str = "FastAPI Starter Template"
-    APP_DESCRIPTION: str = "End-to-end test of FastAPI project bootstrap and reusable CI"
+    APP_DESCRIPTION: str = (
+        "End-to-end test of FastAPI project bootstrap and reusable CI"
+    )
     APP_VERSION: str = "1.0.0"
     ENVIRONMENT: Literal["development", "staging", "production", "test"] = "development"
     DEBUG: bool = False
