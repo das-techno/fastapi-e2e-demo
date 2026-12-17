@@ -1,0 +1,23 @@
+name: CI
+
+on:
+  push:
+    branches:
+      - main
+      - develop
+  pull_request:
+    branches:
+      - main
+      - develop
+
+permissions:
+  contents: read
+
+jobs:
+  ci:
+    uses: amaldas-interloid/team-cicd-automation/.github/workflows/python-ci.yml@develop
+    with:
+      python-version: "3.12"
+      package-manager: uv
+      lint-command: "ruff check . && ruff format --check ."
+      test-command: "pytest -v"

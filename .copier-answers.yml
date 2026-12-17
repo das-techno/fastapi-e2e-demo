@@ -1,0 +1,19 @@
+# Changes here will be overwritten by Copier
+_commit: 5db5034
+_src_path: git@github.com:amaldas-interloid/fastapi-starter-template.git
+access_token_expire_minutes: 30
+db_driver: postgresql+asyncpg
+db_host: localhost
+db_name: fastapi_e2e_demo_db
+db_port: 5432
+db_user: postgres
+enable_auth: true
+enable_tenancy: true
+jwt_algorithm: HS256
+package_manager: uv
+package_name: fastapi_e2e_demo
+project_description: End-to-end test of FastAPI project bootstrap and reusable CI
+project_name: FastAPI Starter Template
+project_slug: fastapi-e2e-demo
+python_version: '3.12'
+refresh_token_expire_days: 7
